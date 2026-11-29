@@ -17,15 +17,8 @@ stores:
         herdr-app:
             target: ~/.config/herdr-app
             files:
-                - mods/my-pane/main.js
-                - mods/my-pane/vscode.svg
-                - mods/my-pane/mod.json
-                - mods/my-pane/close.svg
-                - mods/my-pane/split-down.svg
-                - mods/my-pane/split-right.svg
-                - mods/my-pane/unzoom.svg
-                - mods/my-pane/zoom.svg
                 - layouts/my-main.json
+                - mods/my-pane
         k9s:
             target: ~/.config/k9s
         kanata:
