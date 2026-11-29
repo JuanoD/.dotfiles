@@ -88,7 +88,7 @@ proto_shims() {
   fi
 }
 
-if [[ $TERM_PROGRAM -eq "vscode" ]]; then
+if [[ $TERM_PROGRAM == "vscode" ]]; then
   export EDITOR="code --wait"
   export VISUAL="code --wait"
 else
@@ -119,7 +119,7 @@ eval "$(starship init zsh)"
 # Aliases
 # ==================================
 alias lzd=lazydocker
-alias lzd=lazygit
+alias lzg=lazygit
 alias vim=nvim
 alias explorer=/mnt/c/Windows/explorer.exe
 alias cls=clear
