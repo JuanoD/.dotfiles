@@ -1,0 +1,34 @@
+[dotfiles]
+
+# --- whole-directory symlinks ---
+
+"~/.config/MangoHud" = { source = "config/MangoHud", mode = "symlink" }
+"~/.config/ghostty" = { source = "config/ghostty", mode = "symlink" }
+"~/.config/helix" = { source = "config/helix", mode = "symlink" }
+"~/.config/k9s" = { source = "config/k9s", mode = "symlink" }
+"~/.config/kanata" = { source = "config/kanata", mode = "symlink" }
+"~/.config/mise" = { source = "config/mise", mode = "symlink" }
+"~/.config/mprocs" = { source = "config/mprocs", mode = "symlink" }
+"~/.config/niri" = { source = "config/niri", mode = "symlink" }
+"~/.config/yazi" = { source = "config/yazi", mode = "symlink" }
+"~/.config/zellij" = { source = "config/zellij", mode = "symlink" }
+"~/.config/wlr-which-key" = { source = "config/wlr-which-key", mode = "symlink" }
+
+# --- per-file symlinks ---
+
+"~/.local/bin" = { source = "bin", mode = "symlink-each" }
+"~/.config/pipewire/pipewire.conf.d" = { source = "config/pipewire/pipewire.conf.d", mode = "symlink-each" }
+"~/.config/systemd/user" = { source = "config/systemd/user", mode = "symlink-each" }
+
+# --- recursive per-file symlinks ---
+# 
+"~/.config/nvim" = { source = "config/nvim", mode = "symlink-each", exclude = [".gitignore", ".git"] }
+
+# --- single-file symlinks ---
+
+"~/.config/herdr/config.toml" = { source = "config/herdr/config.toml", mode = "symlink" }
+"~/.config/herdr-app/layouts/my-main.json" = { source = "config/herdr-app/layouts/my-main.json", mode = "symlink" }
+"~/.config/herdr-app/mods/my-pane" = { source = "config/herdr-app/mods/my-pane", mode = "symlink" }
+"~/.config/kitty/kitty.conf" = { source = "config/kitty/kitty.conf", mode = "symlink" }
+"~/.config/starship.toml" = { source = "config/starship/starship.toml", mode = "symlink" }
+"~/.kube/kubie.yaml" = { source = "config/kube/kubie.yaml", mode = "symlink" }
