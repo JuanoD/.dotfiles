@@ -1,7 +1,9 @@
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
+all_compile = false
 
 [tools]
 gh = "latest"
 node = "26"
+opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
 pnpm = "12"
