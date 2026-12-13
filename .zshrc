@@ -12,13 +12,13 @@ HISTFILE=~/.histfile
 HISTSIZE=1000
 SAVEHIST=1000
 setopt autocd extendedglob
-bindkey -v
+bindkey -e
 # End of lines configured by zsh-newuser-install
 # bindkey '^H' backward-kill-word
 # bindkey '5~' kill-word
 
-export ZSH="$HOME/.oh-my-zsh"
-zstyle ':omz:update' mode reminder # just remind me to update when it's time
+# export ZSH="$HOME/.oh-my-zsh"
+# zstyle ':omz:update' mode reminder # just remind me to update when it's time
 
 # ==================================
 # PLUGINS
@@ -30,12 +30,12 @@ if [[ $TERM_PROGRAM == "WarpTerminal" ]]; then
   SPACESHIP_PROMPT_ASYNC=FALSE
 fi
 if [[ $TERM_PROGRAM == "ghostty" && -z $HC_TERMINAL_ID ]]; then
-  ZELLIJ_AUTO_ATTACH=true
-  ZELLIJ_AUTO_EXIT=true
-  eval "$(zellij setup --generate-auto-start zsh)"
+  # ZELLIJ_AUTO_ATTACH=true
+  # ZELLIJ_AUTO_EXIT=true
+  # eval "$(zellij setup --generate-auto-start zsh)"
 fi
 
-ZSH_TMUX_AUTOQUIT=false
+
 GIT_AUTO_FETCH_INTERVAL=120
 plugins=(
   zsh-autosuggestions
@@ -44,25 +44,15 @@ plugins=(
   # tmux
   git-auto-fetch
 )
-# eval `keychain --eval id_rsa quick_rsa`
-source $ZSH/oh-my-zsh.sh
-# export TERM=screen-256color
+# source $ZSH/oh-my-zsh.sh
 
 # ==================================
 # Exports
 # ==================================
 PATH="$HOME/.local/bin:$PATH"
 
-# export VOLTA_HOME="$HOME/.volta"
-# export PATH="$VOLTA_HOME/bin:$PATH"
-# remove_volta() {
-#   export PATH="$(echo $PATH | sed "s#$VOLTA_HOME/bin##g")"
-# }
-# export VOLTA_FEATURE_PNPM=1
-source <(mise activate zsh)
 
-export PYENV_ROOT="$HOME/.pyenv"
-# command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
+
 export PATH="$PYENV_ROOT/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 
@@ -71,8 +61,6 @@ export PATH="$HOME/.moon/bin:$PATH"
 # proto
 export PROTO_HOME="$HOME/.proto"
 
-export SDKMAN_DIR=$(brew --prefix sdkman-cli)/libexec
-[[ -s "${SDKMAN_DIR}/bin/sdkman-init.sh" ]] && source "${SDKMAN_DIR}/bin/sdkman-init.sh"
 # export PATH="$PROTO_HOME/bin:$PATH"
 # export PATH="$PROTO_HOME/shims:$PATH"
 
@@ -103,16 +91,7 @@ fi
 # ==================================
 # Evals
 # ==================================
-MISE="$HOME/.local/bin/mise"
-if [[ -e $MISE ]]; then
-  eval "$($MISE activate -s zsh)"
-fi
-
-# if [[ -e "$(which pyenv)" ]]; then
-# eval "$(pyenv init -)"
-# eval "$(pyenv virtualenv-init -)"
-# fi
-
+source <(mise activate zsh)
 eval "$(starship init zsh)"
 
 # ==================================
@@ -254,9 +233,6 @@ fi
 if [[ -e "$(which moon)" ]]; then
   source <(moon completions)
 fi
-# if [[ -e "$(which volta)" ]]; then
-#   source <(volta completions zsh)
-# fi
 if [[ -e "$(which uv)" ]]; then
   source <(uv generate-shell-completion zsh)
 fi
@@ -273,5 +249,8 @@ function make_completions() {
   fi
   if [[ -e "$(which dagger)" ]]; then
     dagger completion zsh >$compdir/.dagger.zsh
+  fi
+  if [[ -e "$(which moon)" ]]; then
+    moon completions >$compdir/.moon.zsh
   fi
 }

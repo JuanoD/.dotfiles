@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+
+file="/sys/class/power_supply/BAT0/charge_types"
+
+function change () {
+  echo $1 | sudo tee $file
+}
+
+case "$1" in
+  "")
+    cat $file
+    ;;
+
+  status)
+    cat /sys/class/power_supply/BAT0/power_now
+    ;;
+
+  "full-status")
+    upower -i $(upower -e | grep battery) | grep -E "energy-rate|energy"
+    ;;
+
+  standard)
+    change Standard
+    ;;
+
+  preservation | conservation | Long_Life | long_life)
+    change Long_Life
+    ;;
+
+  fast | Fast)
+    change Fast
+    ;;
+
+  *)
+    echo "Usage: $0 {standard|conservation|fast}"
+    ;;
+esac

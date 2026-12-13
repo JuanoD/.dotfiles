@@ -1,11 +1,16 @@
 [Unit]
 Description = Mount my gdrive sync using rclone
+Wants=network-online.target
+After=newtork-online.target
 
 [Service]
-
+Type=notify
 StandardOutput = journal
 
-ExecStart = rclone mount db: %h/Documents/.syncs/drive -v --vfs-cache-mode full --vfs-cache-max-age=9999h --vfs-refresh --vfs-fast-fingerprint --dir-cache-time 9999h --vfs-cache-max-size 10M
+ExecStart = /run/current-system/sw/bin/rclone mount db: %h/Documents/.syncs/drive -v --vfs-cache-mode full --vfs-cache-max-age=9999h --vfs-refresh --vfs-fast-fingerprint --dir-cache-time 9999h --vfs-cache-max-size 10M
+ExecStop = /run/wrappers/bin/fusermount3 -u %h/Documents/.syncs/drive
+Restart=on-failure
+RestartSec=10
 
 [Install]
 WantedBy = default.target

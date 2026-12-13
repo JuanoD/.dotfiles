@@ -15,5 +15,8 @@ input {
     }
     keyboard {
         numlock
+        xkb {
+            layout "latam"
+        }
     }
 }
