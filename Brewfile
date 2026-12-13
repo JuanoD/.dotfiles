@@ -4,51 +4,108 @@ tap "charmbracelet/tap"
 tap "dagger/tap"
 tap "derailed/k9s"
 tap "dgr8akki/tap"
+tap "deveshctl/tap"
 tap "int128/kubelogin"
 tap "jrockway/tap"
 tap "kcl-lang/tap"
+tap "kcl-lang/tap", trusted: { formulae: ["kcl-lsp"] }
+tap "psviderski/tap"
 tap "sdkman/tap"
 tap "tilt-dev/tap"
+# Simple API client (Postman-like) in your terminal
 brew "atac"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@4"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Yet another cross-platform graphical process/system monitor
 brew "bottom"
 brew "gcc"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
 brew "cbonsai"
 brew "chromaprint"
+# CLI to install, manage & troubleshoot Kubernetes clusters running Cilium
+brew "cilium-cli"
+# Home for the Cluster Management API work, a subproject of sig-cluster-lifecycle
 brew "clusterctl"
 brew "cmatrix"
+# Top-like interface for container metrics
 brew "ctop"
+# Modern diagram scripting language that turns text to diagrams
 brew "d2"
+# Process manager for dev and prod
+brew "dekit"
+# Tool for exploring each layer in a docker image
+brew "dive"
+# Command-line DNS Client for Humans
 brew "doggo"
+# Opinionated Dockerfile linter
+brew "droast"
+# Modern, maintained replacement for ls
 brew "eza"
+# Small command-line JSON log viewer
 brew "fblog"
+# GNU compiler collection
+brew "gcc"
+# Deploy Kubernetes Helm Charts
 brew "helmfile"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# Handy way to save and run project-specific commands
+brew "just"
+# Little helper to run CNCF's k3s in Docker
 brew "k3d"
+# Modern load testing tool, using Go and JavaScript
 brew "k6"
+# Cross-platform software keyboard remapper for Linux, macOS and Windows
 brew "kanata"
+# Kubernetes command-line interface
 brew "kubernetes-cli"
+# Much more powerful alternative to kubectx and kubens
 brew "kubie"
+# Lazier way to manage everything docker
 brew "lazydocker"
+# Simple terminal UI for git commands
 brew "lazygit"
+# Fast and powerful Git hooks manager for any type of projects
 brew "lefthook"
+# Run a Kubernetes cluster locally
 brew "minikube"
+# Task runner and repo management tool for the web ecosystem, written in Rust
 brew "moon"
 brew "mprocs"
+# ContaiNERD CTL - Docker-compatible CLI for containerd
 brew "nerdctl"
+# Selects the right Node package manager based on lockfiles
 brew "ni"
+# Modern shell for the GitHub era
 brew "nushell"
+# Interactive GPU process monitor
 brew "nvtop"
+# Open source, general-purpose policy engine
 brew "opa"
+# Fast Git hook manager written in Rust, drop-in alternative to pre-commit
 brew "prek"
+# Extremely fast Python linter, written in Rust
 brew "ruff"
+# Editor of encrypted files
 brew "sops"
+# Cross-shell prompt for astronauts
 brew "starship"
+# CLI for out-of-band management of Kubernetes nodes created by Talos
 brew "talosctl"
+# General purpose fuzzy finder TUI
 brew "television"
+# Feature rich terminal file transfer and explorer
 brew "termscp"
+# Define your dev environment as code. For microservice apps on Kubernetes
 brew "tilt"
+# Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
+# Pluggable terminal workspace, with terminal multiplexer as the base feature
 brew "zellij"
 brew "anomalyco/tap/opencode"
 brew "ariga/tap/atlas"
@@ -61,12 +118,38 @@ brew "jrockway/tap/kubectl-jq"
 brew "kcl-lang/tap/kcl"
 brew "sdkman/tap/sdkman-cli"
 brew "tilt-dev/tap/ctlptl"
+# Find security issues in GitHub Actions setups
+brew "zizmor"
+# OpenCode V2 - the AI coding agent for the terminal
+brew "anomalyco/tap/opencode-v2", trusted: true
+# A database toolkit
+brew "ariga/tap/atlas", trusted: true
+# Dagger is an integrated platform to orchestrate the delivery of applications
+brew "dagger/tap/dagger", trusted: true
+# Kubernetes CLI To Manage Your Clusters In Style!
+brew "derailed/k9s/k9s", trusted: true
+# Terminal-based Docker image layer inspector
+brew "deveshctl/tap/layerx", trusted: true
+# A kubectl plugin for Kubernetes OpenID Connect authentication
+brew "int128/kubelogin/kubelogin", trusted: true
+# Query Kubernetes objects with JQ
+brew "jrockway/tap/kubectl-jq", trusted: true
+# KCL Command Line Interface
+brew "kcl-lang/tap/kcl", trusted: true
+# SDKMAN! the Software Development Kit Manager
+brew "sdkman/tap/sdkman-cli", trusted: true
+# Making local Kubernetes clusters easy to set up and tear down
+brew "tilt-dev/tap/ctlptl", trusted: true
+# Terminal-based AI coding assistant
 cask "claude-code"
+# Upload Docker images to remote servers via SSH without an external registry.
+cask "psviderski/tap/docker-pussh", trusted: true
 vscode "adpyke.codesnap"
 vscode "alefragnani.project-manager"
 vscode "anthropic.claude-code"
 vscode "astro-build.astro-vscode"
 vscode "asvetliakov.vscode-neovim"
+vscode "biomejs.biome"
 vscode "bradlc.vscode-tailwindcss"
 vscode "catppuccin.catppuccin-vsc"
 vscode "charliermarsh.ruff"
@@ -93,6 +176,7 @@ vscode "fregante.ghost-text"
 vscode "golang.go"
 vscode "hashicorp.terraform"
 vscode "jetpack-io.devbox"
+vscode "jnoortheen.nix-ide"
 vscode "jock.svg"
 vscode "johnpapa.vscode-peacock"
 vscode "kcl.kcl-vscode-extension"
@@ -137,6 +221,7 @@ vscode "ms-vsliveshare.vsliveshare"
 vscode "mtxr.sqltools"
 vscode "mtxr.sqltools-driver-pg"
 vscode "mxsdev.typescript-explorer"
+vscode "myriad-dreamin.tinymist"
 vscode "naumovs.color-highlight"
 vscode "nico-castell.linux-desktop-file"
 vscode "ninoseki.vscode-mogami"
@@ -168,6 +253,7 @@ vscode "svelte.svelte-vscode"
 vscode "tamasfe.even-better-toml"
 vscode "tauri-apps.tauri-vscode"
 vscode "terrastruct.d2"
+vscode "thenuprojectcontributors.vscode-nushell-lang"
 vscode "tilt-dev.tiltfile"
 vscode "tomoki1207.pdf"
 vscode "trunk.io"
@@ -191,6 +277,16 @@ go "golang.org/x/tools/gopls"
 go "github.com/rahji/helix-ghost"
 go "honnef.co/go/tools/cmd/staticcheck"
 go "github.com/cushycush/store/v2/cmd/store"
+cargo "ast-bro"
+cargo "aube"
+cargo "cargo-binstall"
+cargo "cargo-insta"
+cargo "cargo-llvm-cov"
+cargo "cargo-nextest"
+cargo "cargo-update"
+cargo "tauri-cli"
+cargo "wasm-pack"
+cargo "worktree-linker"
 uv "beets[chroma,discogs,lyrics,web]"
 uv "posting"
 uv "qmk", with: ["appdirs"]
@@ -221,6 +317,7 @@ flatpak "io.github.wiiznokes.fan-control"
 flatpak "io.gitlab.liferooter.TextPieces"
 flatpak "io.missioncenter.MissionCenter"
 flatpak "io.podman_desktop.PodmanDesktop"
+flatpak "it.mijorus.gearlever"
 flatpak "it.mijorus.smile"
 flatpak "md.obsidian.Obsidian"
 flatpak "net.blockbench.Blockbench"
