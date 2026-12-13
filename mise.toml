@@ -2,6 +2,7 @@
 
 # --- whole-directory symlinks ---
 
+"~/.config/nixos" = { source = "config/nixos", mode = "symlink" }
 "~/.config/MangoHud" = { source = "config/MangoHud", mode = "symlink" }
 "~/.config/ghostty" = { source = "config/ghostty", mode = "symlink" }
 "~/.config/helix" = { source = "config/helix", mode = "symlink" }
@@ -21,7 +22,7 @@
 "~/.config/systemd/user" = { source = "config/systemd/user", mode = "symlink-each" }
 
 # --- recursive per-file symlinks ---
-# 
+#
 "~/.config/nvim" = { source = "config/nvim", mode = "symlink-each", exclude = [".gitignore", ".git"] }
 
 # --- single-file symlinks ---

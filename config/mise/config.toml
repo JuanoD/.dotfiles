@@ -1,9 +1,11 @@
 [settings]
 idiomatic_version_file_enable_tools = ["node", "python"]
 all_compile = false
+experimental = true
 
 [tools]
 gh = "latest"
 node = "26"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 pnpm = "12"
+uv = "latest"

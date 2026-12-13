@@ -1,0 +1,8 @@
+[tasks.update]
+run = "nh os switch . --diff full"
+
+[tasks.reset-count]
+run = '''
+sudo rm /nix/var/nix/profiles/system-*
+nh os boot . --diff full
+''''

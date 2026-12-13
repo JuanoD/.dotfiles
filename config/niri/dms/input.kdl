@@ -14,9 +14,9 @@ input {
         dwt
     }
     keyboard {
-        numlock
         xkb {
             layout "latam"
         }
+        numlock
     }
 }
