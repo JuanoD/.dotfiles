@@ -4,15 +4,16 @@ Description = Start and keep qpwgraph running
 [Service]
 
 StandardOutput = journal
+StandardError = journal
 
 Environment=QT_QPA_PLATFORMTHEME=qt6ct
 Environment=QT_QPA_PLATFORM=wayland
 
-ExecStartPre=/bin/sleep 5
-ExecStart = qpwgraph -m
+ExecStartPre=/run/current-system/sw/bin/sleep 5
+ExecStart = /run/current-system/sw/bin/qpwgraph -m
 Restart=always
 RestartSec=0.1
-RestartSteps=0.2
+RestartSteps=1
 RestartMaxDelaySec=5
 
 [Install]

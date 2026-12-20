@@ -4,8 +4,17 @@ all_compile = false
 experimental = true
 
 [tools]
+aube = "latest"
+aws-cli = "latest"
+borg = "latest"
+dekit = "latest"
+gdu = "latest"
 gh = "latest"
+kubectl = "latest"
 node = "26"
-opencode = "latest"
+"npm:@opencode/browse" = "latest"
 pnpm = "12"
 uv = "latest"
+aws = { version = "latest", symlink_bins = "true" }
+claude-code = "latest"
+opencode = "latest"

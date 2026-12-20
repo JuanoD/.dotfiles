@@ -23,6 +23,8 @@
         winetricks
         wine64
         wine-wayland
+        mangohud
+        gamemode
       ];
     };
 }

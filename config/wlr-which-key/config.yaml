@@ -1,0 +1,19 @@
+# namespace: "wlr_which_key"
+background: "#1E1E2E"
+color: "#CDD6F4"
+menu:
+  - key: p
+    desc: Power
+    submenu:
+      - key: s
+        desc: Sleep
+        cmd: systemctl suspend
+      - key: r
+        desc: Reboot
+        cmd: reboot
+      - key: o
+        desc: Off
+        cmd: poweroff
+      - key: h
+        desc: Hibernate
+        cmd: systemctl hibernate

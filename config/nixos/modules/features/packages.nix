@@ -27,22 +27,19 @@
         programs.appimage.enable = true;
         programs.appimage.binfmt = true;
         programs.appimage.package = pkgs.appimage-run.override {
-          extraPkgs = pkgs: with pkgs;[
-            webkitgtk_4_1
-            libsoup_3
-            libepoxy
-          ];
+          extraPkgs =
+            pkgs: with pkgs; [
+              webkitgtk_4_1
+              libsoup_3
+              libepoxy
+            ];
         };
         environment.systemPackages = with pkgs; [
           gearlever
           peazip
-          kotofetch
-          rustup
           slack
           _1password-cli
           _1password-gui
-          kubie
-          layerx
           thunderbird
           # rustdesk # takes too long to build. just use appimage
           blender
@@ -72,7 +69,6 @@
           # zellij
           zoom-us
           obsidian
-          bottom
           picard
           lmms-full
           kicad
@@ -80,7 +76,9 @@
           deskflow
           pika-backup
           borgbackup
-          # borgmatic
+          # borgmatic # cannot install browser with nix. got it from uv
+          kando
+          postgresql
         ];
         services.kanata = {
           enable = true;

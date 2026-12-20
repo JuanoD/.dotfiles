@@ -6,6 +6,7 @@ After=newtork-online.target
 [Service]
 Type=notify
 StandardOutput = journal
+StandardError = journal
 
 ExecStart = /run/current-system/sw/bin/rclone mount db: %h/Documents/.syncs/drive -v --vfs-cache-mode full --vfs-cache-max-age=9999h --vfs-refresh --vfs-fast-fingerprint --dir-cache-time 9999h --vfs-cache-max-size 10M
 ExecStop = /run/wrappers/bin/fusermount3 -u %h/Documents/.syncs/drive

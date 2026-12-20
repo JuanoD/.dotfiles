@@ -214,6 +214,8 @@ window-rule {
     match app-id="obsidian"
     match app-id="md.Obsidian"
     match app-id="discord"
+    match app-id="orca-slicer"
+    match app-id="mitcad"
     default-column-width { proportion 0.8; }
 }
 window-rule {
@@ -274,6 +276,10 @@ binds {
     Mod {
         release { toggle-overview; }
     }
+    Mod+Return { spawn "wlr-which-key"; }
+    Mod+Tab repeat=false { toggle-overview; }
+    Mod+Shift+apostrophe { show-hotkey-overlay; }
+
 }
 
 // DMS Include Configs

@@ -9,12 +9,20 @@
       programs.zsh.syntaxHighlighting.enable = true;
       programs.starship.enable = true;
       programs.television.enable = true;
-      programs.yazi.enable = true;
       programs.lazygit.enable = true;
       programs.git.enable = true;
       programs.zoxide.enable = true;
       environment.systemPackages = with pkgs; [
         lazydocker
+        yazi
+        bottom
+        ctop
+        doggo
+        kubie
+        layerx
+        kubectl
+        rustup
+        kotofetch
       ];
       programs.nix-ld = {
         enable = true;
