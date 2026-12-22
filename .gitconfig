@@ -34,6 +34,7 @@ orebase = rebase "@{u}"
 smerge = !git fetch -p && git merge $1 --no-edit && git reset @{u} && :
 search-log = !~/bin/git-search-log
 rm-merged = !git branch -vv | grep 'gone]' | awk '{print $1}' | xargs git branch -D
+	upstream = !git branch -u origin/$(git branch --show-current)
 
 [push]
 autoSetupRemote = true
