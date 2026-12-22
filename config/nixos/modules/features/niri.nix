@@ -96,6 +96,7 @@
       environment.systemPackages =
         with pkgs;
         [
+          inputs.firefox.packages.${pkgs.stdenv.hostPlatform.system}.firefox-devedition-bin
           xwayland-satellite
           wl-clipboard
           ghostty

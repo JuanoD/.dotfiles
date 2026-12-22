@@ -79,6 +79,7 @@
           # borgmatic # cannot install browser with nix. got it from uv
           kando
           postgresql
+          gucharmap
         ];
         services.kanata = {
           enable = true;

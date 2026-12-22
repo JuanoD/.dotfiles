@@ -25,12 +25,6 @@
 
       networking.networkmanager.enable = true;
 
-      # Configure keymap in X11
-      services.xserver.xkb = {
-        layout = "latam";
-        variant = "";
-      };
-
       environment.systemPackages = with pkgs; [
         zed-editor
         borgbackup
