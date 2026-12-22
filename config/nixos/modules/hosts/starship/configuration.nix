@@ -1,5 +1,21 @@
-{ inputs, ... }:
+{ den, inputs, ... }:
 {
+  den.aspects.starship.includes = [
+    den.aspects.shell
+    den.aspects.secureBoot
+    den.aspects.nvidia
+    den.aspects.niri
+    den.aspects.ssh
+    den.aspects.vpn
+    den.aspects.productivity
+    den.aspects.packages
+    den.aspects.locale
+    den.aspects.gaming
+    den.aspects.credentials
+    den.aspects.virt
+    den.aspects.fonts
+    den.aspects._8bitdo-rules
+  ];
   den.aspects.starship.nixos =
     { pkgs, ... }:
     {
@@ -22,7 +38,13 @@
       fileSystems."/mnt/d" = {
         device = "/dev/disk/by-uuid/D016374416372ABC";
         fsType = "ntfs3";
-        options = [ "nosuid" "nodev" "nofail" "x-gvfs-show" "x-gvfs-name=D" ];
+        options = [
+          "nosuid"
+          "nodev"
+          "nofail"
+          "x-gvfs-show"
+          "x-gvfs-name=D"
+        ];
       };
 
       networking.networkmanager.enable = true;

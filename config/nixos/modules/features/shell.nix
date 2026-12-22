@@ -23,6 +23,11 @@
         kubectl
         rustup
         kotofetch
+        wget
+        unzip
+        # troubleshootings stuff
+        usbutils
+        pciutils
       ];
       programs.nix-ld = {
         enable = true;
