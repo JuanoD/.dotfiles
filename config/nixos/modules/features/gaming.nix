@@ -19,10 +19,9 @@
         unstable.discord
         r2modman
         lutris-free
-        wine
+        wineWow64Packages.wayland
+        # wine-wayland
         winetricks
-        wine64
-        wine-wayland
         mangohud
         gamemode
       ];
