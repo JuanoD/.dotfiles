@@ -14,13 +14,6 @@
         powerManagement.enable = true;
       };
 
-      # Early KMS: the driver is loaded before plymouth, the LUKS prompt and the greeter.
-      boot.initrd.kernelModules = [
-        "nvidia"
-        "nvidia_modeset"
-        "nvidia_drm"
-      ];
-
       # nvidia-vaapi-driver decodes inside Firefox's RDD process, which the sandbox blocks.
       environment.sessionVariables.MOZ_DISABLE_RDD_SANDBOX = "1";
     };
