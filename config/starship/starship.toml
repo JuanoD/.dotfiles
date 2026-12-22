@@ -7,7 +7,7 @@ palette = "catppuccin_mocha"
 add_newline = false
 format = """
 [](green)\
-[$os($shell )$username](bg:green fg:base)\
+[$os($shell )$username(@$hostname) ](bg:green fg:base)\
 [](bg:lavender fg:green)\
 [$directory($env_var )](bg:lavender fg:base)\
 [](fg:lavender bg:yellow)\
@@ -101,7 +101,8 @@ symbol = "🐹"
 format = "$symbol$version"
 
 [hostname]
-format = "[($hostname)]($style)"
+format = "$hostname"
+ssh_only = true
 disabled = false
 
 [java]
@@ -182,7 +183,7 @@ format = " $time"
 
 [username]
 show_always = true
-format = "$user "
+format = "$user"
 disabled = false
 
 # palette tables should be last in the config ⚓️
