@@ -4,6 +4,7 @@
     orbiter.users.juanod = { };
     orbiter-ext.users.juanod = { };
     starship.users.juanod = { };
+    gmk.users.juanod = { };
   };
 
   # Each host takes its hostname from its declaration.
