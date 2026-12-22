@@ -18,3 +18,7 @@ uv = "latest"
 aws = { version = "latest", symlink_bins = "true" }
 claude-code = "latest"
 opencode = "latest"
+ni = "latest"
+lua-language-server = "latest"
+python = "latest"
+"pypi:borgmatic" = { version = "latest", extras = "browse" }
