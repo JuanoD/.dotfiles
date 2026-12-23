@@ -5,6 +5,7 @@
     {
       programs.zsh.enable = true;
       programs.zsh.ohMyZsh.enable = true;
+      programs.zsh.ohMyZsh.plugins = [ "git-auto-fetch" ];
       programs.zsh.autosuggestions.enable = true;
       programs.zsh.syntaxHighlighting.enable = true;
       programs.starship.enable = true;
@@ -13,6 +14,7 @@
       programs.git.enable = true;
       programs.zoxide.enable = true;
       environment.systemPackages = with pkgs; [
+        eza
         lazydocker
         yazi
         bottom
@@ -21,8 +23,11 @@
         kubie
         layerx
         kubectl
+        fblog
         rustup
+        clang # needed by rust for the linker. gcc should also work
         kotofetch
+        pay-respects
         wget
         unzip
         # troubleshootings stuff
@@ -32,6 +37,7 @@
       programs.nix-ld = {
         enable = true;
         libraries = with pkgs; [
+          openssl_4_1
         ];
       };
 

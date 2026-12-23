@@ -17,9 +17,6 @@ bindkey -e
 # bindkey '^H' backward-kill-word
 # bindkey '5~' kill-word
 
-# export ZSH="$HOME/.oh-my-zsh"
-# zstyle ':omz:update' mode reminder # just remind me to update when it's time
-
 # ==================================
 # PLUGINS
 # ==================================
@@ -35,25 +32,12 @@ if [[ $TERM_PROGRAM == "ghostty" && -z $HC_TERMINAL_ID ]]; then
   # eval "$(zellij setup --generate-auto-start zsh)"
 fi
 
-
 GIT_AUTO_FETCH_INTERVAL=120
-plugins=(
-  zsh-autosuggestions
-  zsh-syntax-highlighting
-  # ssh-agent
-  # tmux
-  git-auto-fetch
-)
-# source $ZSH/oh-my-zsh.sh
 
 # ==================================
 # Exports
 # ==================================
 PATH="$HOME/.local/bin:$PATH"
-
-
-
-export PATH="$PYENV_ROOT/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 
 # moon
@@ -105,7 +89,10 @@ alias cls=clear
 alias doco="docker compose"
 alias dockerps="docker ps --format \"table {{.ID}}\t{{.Image}}\t{{.Status}}\t{{.Names}}\""
 alias k=kubectl
-alias f="$(pay-respects zsh)"
+
+if [[ -e "$(which pay-respects)" ]]; then
+    alias f="$(pay-respects zsh)"
+fi
 alias sude="sudo --preserve-env=HOME,PATH"
 alias dsh="devbox shell"
 
