@@ -30,6 +30,8 @@
 "~/.config/herdr/config.toml" = { source = "config/herdr/config.toml", mode = "symlink" }
 "~/.config/herdr-app/layouts/my-main.json" = { source = "config/herdr-app/layouts/my-main.json", mode = "symlink" }
 "~/.config/herdr-app/mods/my-pane" = { source = "config/herdr-app/mods/my-pane", mode = "symlink" }
+"~/.config/herdr-app/settings.json" = { source = "config/herdr-app/settings.json", mode = "symlink" }
+"~/.config/herdr-app/keys.json" = { source = "config/herdr-app/keys.json", mode = "symlink" }
 "~/.config/kitty/kitty.conf" = { source = "config/kitty/kitty.conf", mode = "symlink" }
 "~/.config/starship.toml" = { source = "config/starship/starship.toml", mode = "symlink" }
 "~/.kube/kubie.yaml" = { source = "config/kube/kubie.yaml", mode = "symlink" }
