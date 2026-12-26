@@ -2,6 +2,13 @@
 {
   den.aspects.niri.nixos =
     { pkgs, lib, ... }:
+    let
+      system = pkgs.stdenv.hostPlatform.system;
+      useFlakePackages = true;
+      dms = inputs.dms.packages.${system}.default;
+      dfiles = inputs.dfiles.packages.${system}.default;
+      dux-greeter = inputs.dux-greeter.packages.${system}.default;
+    in
     {
       imports = [
         inputs.nixdatifier.nixosModules.default
@@ -17,11 +24,12 @@
       };
 
       # NixOS generations, package diffs and flake updates in the tray
-      programs.nixdatifier.enable = true;
+      programs.nixdatifier.enable =  true;
 
       # greeter and sercrets service
       services.displayManager.dux-greeter = {
         enable = true;
+        package = lib.mkIf useFlakePackages dux-greeter;
         compositor.name = "niri";
         configHome = "/home/juanod";
 
@@ -45,6 +53,7 @@
         systemd = {
           enable = true;
         };
+        package = lib.mkIf useFlakePackages dms;
       };
       # systemd.user.services.dms = {
       #   after = [ "niri.service" ];
@@ -67,6 +76,7 @@
       hardware.bluetooth.enable = true;
       hardware.sane.enable = true;
       services.libinput.enable = true;
+      hardware.opentabletdriver.enable = true;
       services.fwupd.enable = true;
       services.geoclue2.enable = true;
       services.power-profiles-daemon.enable = true;
@@ -76,6 +86,7 @@
       services.colord.enable = true;
       programs.dux-files = {
         enable = true;
+        package = lib.mkIf useFlakePackages dfiles;
         systemd = {
           enable = true;
           target = "graphical-session.target";
@@ -122,7 +133,6 @@
           gnome-font-viewer
           gnome-logs
           dconf-editor
-          gnome-control-center # needed by niri global shortcuts
           adwaita-icon-theme
         ]
         # kde packages

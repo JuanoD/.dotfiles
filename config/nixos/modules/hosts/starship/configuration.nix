@@ -15,6 +15,7 @@
     den.aspects.virt
     den.aspects.fonts
     den.aspects._8bitdo-rules
+    den.aspects.openmouse-rules
     den.aspects.audio
   ];
   den.aspects.starship.nixos =

@@ -24,6 +24,7 @@
 # --- recursive per-file symlinks ---
 #
 "~/.config/nvim" = { source = "config/nvim", mode = "symlink-each", exclude = [".gitignore", ".git"] }
+"~/.config/television" = { source = "config/television", mode = "symlink-each" }
 
 # --- single-file symlinks ---
 

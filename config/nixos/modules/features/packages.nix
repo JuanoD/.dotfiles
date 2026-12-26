@@ -53,7 +53,6 @@
           mission-center
           strawberry
           onlyoffice-desktopeditors
-          # opentabletdriver
           pixieditor
           pika-backup
           kanata
@@ -80,6 +79,7 @@
           kando
           postgresql
           gucharmap
+          inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
         services.kanata = {
           enable = true;

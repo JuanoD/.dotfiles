@@ -89,6 +89,7 @@ alias cls=clear
 alias doco="docker compose"
 alias dockerps="docker ps --format \"table {{.ID}}\t{{.Image}}\t{{.Status}}\t{{.Names}}\""
 alias k=kubectl
+alias myip="curl ifconfig.me"
 
 if [[ -e "$(which pay-respects)" ]]; then
     alias f="$(pay-respects zsh)"

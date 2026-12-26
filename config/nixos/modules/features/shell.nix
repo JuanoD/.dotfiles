@@ -15,6 +15,7 @@
       programs.zoxide.enable = true;
       environment.systemPackages = with pkgs; [
         eza
+        fd
         lazydocker
         yazi
         bottom
