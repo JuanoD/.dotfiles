@@ -31,6 +31,8 @@
         pay-respects
         wget
         unzip
+        jq
+        yq-go
         # troubleshootings stuff
         usbutils
         pciutils

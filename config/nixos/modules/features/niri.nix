@@ -73,10 +73,13 @@
       };
 
       # packages
+      networking.networkmanager.enable = true;
       hardware.bluetooth.enable = true;
       hardware.sane.enable = true;
       services.libinput.enable = true;
       hardware.opentabletdriver.enable = true;
+      services.printing.enable = true;
+      services.hardware.openrgb.enable = true;
       services.fwupd.enable = true;
       services.geoclue2.enable = true;
       services.power-profiles-daemon.enable = true;
@@ -107,6 +110,7 @@
       environment.systemPackages =
         with pkgs;
         [
+          ffmpeg # dms needs it for video thumbnails
           inputs.firefox.packages.${pkgs.stdenv.hostPlatform.system}.firefox-devedition-bin
           xwayland-satellite
           wl-clipboard

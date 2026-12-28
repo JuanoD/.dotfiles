@@ -48,10 +48,6 @@
         ];
       };
 
-      networking.networkmanager.enable = true;
-
-      services.printing.enable = true;
-
       # DO NOT TOUCH https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
       system.stateVersion = "26.11"; # Did you read the comment?
 

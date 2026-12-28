@@ -61,7 +61,7 @@
       inputs.dank-qml-common.follows = "dank-qml-common";
     };
     dux-qt-runtime = {
-      url = "github:duxlabs-dev/dux-qt-runtime/v0.4.89";
+      url = "github:duxlabs-dev/dux-qt-runtime/v0.4.91";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dank-qml-common = {
