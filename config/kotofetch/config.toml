@@ -1,0 +1,18 @@
+[display]
+horizontal_padding = 3
+vertical_padding = 1
+# width = 50
+show_translation = ["furigana", "english", "romaji"]
+quote_color = "#a3be8c"
+translation_color = "dim"
+border_color = "#be8ca3"
+font_size = "medium"
+bold = true
+border = true
+rounded_border = true
+source = true
+modes = ["proverb", "anime", "haiku", "lyrics", "yojijukugo"]
+seed = 0
+centered = true
+dynamic = false
+furigana_position = "above"

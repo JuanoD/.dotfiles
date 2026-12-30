@@ -29,6 +29,7 @@ run = "echo '[bootstrap]\ndotfile_groups = []' > ~/.config/mise/config.local.tom
 "~/.config/mise/config.toml" = { source = "config/mise/config.toml", mode = "symlink" }
 "~/.config/herdr/config.toml" = { source = "config/herdr/config.toml", mode = "symlink" }
 "~/.config/starship.toml" = { source = "config/starship/starship.toml", mode = "symlink" }
+"~/.config/kotofetch/config.toml" = { source = "config/kotofetch/config.toml", mode = "symlink" }
 "~/.kube/kubie.yaml" = { source = "config/kube/kubie.yaml", mode = "symlink" }
 
 [dotfile_groups.desktop]

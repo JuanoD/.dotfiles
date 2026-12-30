@@ -3,6 +3,9 @@ idiomatic_version_file_enable_tools = ["node", "python"]
 all_compile = false
 experimental = true
 
+[settings.self_update]
+auto = true
+
 [tools]
 aube = "latest"
 aws-cli = "latest"

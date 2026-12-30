@@ -14,6 +14,7 @@
       programs.git.enable = true;
       programs.zoxide.enable = true;
       environment.systemPackages = with pkgs; [
+        nushell
         eza
         fd
         lazydocker

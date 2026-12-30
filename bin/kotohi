@@ -1,0 +1,35 @@
+#!/usr/bin/env nu
+
+const max_age = 15min
+
+def cache_dir [] {
+  $env.XDG_CACHE_HOME? | default ($env.HOME | path join ".cache")
+}
+
+def stamp_path [] {
+  cache_dir | path join "kotohi" "timestamp"
+}
+
+def is_stale [path: path] {
+  if not ($path | path exists) {
+    return true
+  }
+
+  let last = (try { open --raw $path | str trim | into datetime } catch { null })
+  if $last == null {
+    return true
+  }
+
+  (date now) - $last > $max_age
+}
+
+def main [] {
+  let stamp = (stamp_path)
+
+  if (is_stale $stamp) {
+    print ""
+    ^kotofetch
+    mkdir ($stamp | path dirname)
+    date now | format date "%+" | save --force $stamp
+  }
+}

@@ -23,8 +23,8 @@
       imports = [ ./_hardware-configuration.nix ];
 
       boot.kernelPackages = pkgs.linuxPackages_7_3; # go back to latest when the issues are fixed
-      specialisation."7.4".configuration = {
-        environment.etc."specialisation".text = "7.4";
+      specialisation."latest".configuration = {
+        environment.etc.specialisation.text = "latest";
         boot.kernelPackages = lib.mkForce pkgs.linuxPackages_latest;
       };
 
@@ -33,6 +33,7 @@
 
       boot.initrd.luks.devices."luks-434a993c-276e-4b1b-a6a8-55696f6c4c35".device =
         "/dev/disk/by-uuid/434a993c-276e-4b1b-a6a8-55696f6c4c35";
+      # boot.resumeDevice = "/dev/dm-0";
 
       # DO NOT TOUCH https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion
       system.stateVersion = "26.11"; # Did you read the comment?
