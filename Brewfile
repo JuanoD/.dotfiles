@@ -3,6 +3,7 @@ tap "ariga/tap"
 tap "charmbracelet/tap"
 tap "dagger/tap"
 tap "derailed/k9s"
+tap "deveshctl/tap"
 tap "dgr8akki/tap"
 tap "deveshctl/tap"
 tap "int128/kubelogin"
@@ -10,7 +11,10 @@ tap "jrockway/tap"
 tap "kcl-lang/tap"
 tap "kcl-lang/tap", trusted: { formulae: ["kcl-lsp"] }
 tap "psviderski/tap"
+tap "kcl-lang/tap", trusted: { formulae: ["kcl-lsp"] }
+tap "reylosql/tap"
 tap "sdkman/tap"
+tap "stablyai/orca", trusted: { casks: ["orca"] }
 tap "tilt-dev/tap"
 # Simple API client (Postman-like) in your terminal
 brew "atac"
@@ -21,14 +25,21 @@ brew "awscli"
 # Yet another cross-platform graphical process/system monitor
 brew "bottom"
 brew "gcc"
+# Yet another cross-platform graphical process/system monitor
+brew "bottom"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@4"
+# Console Bonsai is a bonsai tree generator, written in C using ncurses
 brew "cbonsai"
+# Core component of the AcoustID project (Audio fingerprinting)
 brew "chromaprint"
 # CLI to install, manage & troubleshoot Kubernetes clusters running Cilium
 brew "cilium-cli"
 # Home for the Cluster Management API work, a subproject of sig-cluster-lifecycle
 brew "clusterctl"
+# Console Matrix
 brew "cmatrix"
 # Top-like interface for container metrics
 brew "ctop"
@@ -44,6 +55,8 @@ brew "doggo"
 brew "droast"
 # Modern, maintained replacement for ls
 brew "eza"
+# Opinionated Dockerfile linter
+brew "droast"
 # Small command-line JSON log viewer
 brew "fblog"
 # GNU compiler collection
@@ -75,6 +88,10 @@ brew "minikube"
 # Task runner and repo management tool for the web ecosystem, written in Rust
 brew "moon"
 brew "mprocs"
+# Fast and minimal text editor
+brew "mitos"
+# Task runner and repo management tool for the web ecosystem, written in Rust
+brew "moon"
 # ContaiNERD CTL - Docker-compatible CLI for containerd
 brew "nerdctl"
 # Selects the right Node package manager based on lockfiles
@@ -124,12 +141,16 @@ brew "zizmor"
 brew "anomalyco/tap/opencode-v2", trusted: true
 # A database toolkit
 brew "ariga/tap/atlas", trusted: true
+# A powerful terminal-based AI assistant for developers, providing intelligent coding assistance directly in your terminal.
+brew "charmbracelet/tap/crush", trusted: true
 # Dagger is an integrated platform to orchestrate the delivery of applications
 brew "dagger/tap/dagger", trusted: true
 # Kubernetes CLI To Manage Your Clusters In Style!
 brew "derailed/k9s/k9s", trusted: true
 # Terminal-based Docker image layer inspector
 brew "deveshctl/tap/layerx", trusted: true
+# A beautiful terminal UI for ffmpeg
+brew "dgr8akki/tap/nano-ffmpeg", trusted: true
 # A kubectl plugin for Kubernetes OpenID Connect authentication
 brew "int128/kubelogin/kubelogin", trusted: true
 # Query Kubernetes objects with JQ
@@ -182,7 +203,6 @@ vscode "johnpapa.vscode-peacock"
 vscode "kcl.kcl-vscode-extension"
 vscode "kdl-org.kdl-v1"
 vscode "kend.dancehelixkey"
-vscode "local.dynamic-base16-dankshell"
 vscode "mermaidchart.vscode-mermaid-chart"
 vscode "mhutchie.git-graph"
 vscode "mikestead.dotenv"
@@ -255,7 +275,6 @@ vscode "tauri-apps.tauri-vscode"
 vscode "terrastruct.d2"
 vscode "thenuprojectcontributors.vscode-nushell-lang"
 vscode "tilt-dev.tiltfile"
-vscode "tomoki1207.pdf"
 vscode "trunk.io"
 vscode "trytriplex.triplex-vsce"
 vscode "tsandall.opa"
@@ -275,6 +294,7 @@ vscode "yzane.markdown-pdf"
 vscode "zeshuaro.vscode-python-poetry"
 go "golang.org/x/tools/gopls"
 go "github.com/rahji/helix-ghost"
+go "github.com/nuixyz/kanarenshu/cmd/kanarenshu"
 go "honnef.co/go/tools/cmd/staticcheck"
 go "github.com/cushycush/store/v2/cmd/store"
 cargo "ast-bro"
@@ -286,14 +306,26 @@ cargo "cargo-nextest"
 cargo "cargo-update"
 cargo "tauri-cli"
 cargo "wasm-pack"
+cargo "cargo-nextest"
+cargo "cargo-seek"
+cargo "cargo-update"
+cargo "nil", source: "https://github.com/oxalica/nil"
+cargo "tauri-cli"
+cargo "wasm-pack"
+cargo "wlr-which-key"
 cargo "worktree-linker"
 uv "beets[chroma,discogs,lyrics,web]"
+uv "borgmatic"
+uv "datamodel-code-generator[ruff]"
+uv "piper-tts"
 uv "posting"
 uv "qmk", with: ["appdirs"]
 uv "yt-dlp"
+flatpak "be.alexandervanhee.gradia"
 flatpak "ca.desrt.dconf-editor", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
 flatpak "com.anydesk.Anydesk"
 flatpak "com.calibre_ebook.calibre"
+flatpak "com.github.IsmaelMartinez.teams_for_linux"
 flatpak "com.github.Matoking.protontricks"
 flatpak "com.github.mtkennerly.ludusavi"
 flatpak "com.github.xournalpp.xournalpp", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
@@ -306,6 +338,7 @@ flatpak "com.saivert.pwvucontrol"
 flatpak "com.slack.Slack"
 flatpak "com.spotify.Client"
 flatpak "com.teamspeak.TeamSpeak"
+flatpak "com.usebottles.bottles"
 flatpak "dev.zed.Zed"
 flatpak "fr.handbrake.ghb"
 flatpak "io.dbeaver.DBeaverCommunity"
@@ -324,10 +357,12 @@ flatpak "net.blockbench.Blockbench"
 flatpak "net.davidotek.pupgui2"
 flatpak "net.pixieditor.PixiEditor"
 flatpak "net.scribus.Scribus"
+flatpak "net.veloren.airshipper"
 flatpak "org.ardour.Ardour"
 flatpak "org.audacityteam.Audacity", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
 flatpak "org.avidemux.Avidemux"
 flatpak "org.blender.Blender"
+flatpak "org.flameshot.Flameshot"
 flatpak "org.freecad.FreeCAD"
 flatpak "org.gimp.GIMP"
 flatpak "org.gnome.FileRoller", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
@@ -337,6 +372,7 @@ flatpak "org.kde.krita"
 flatpak "org.kde.okular", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
 flatpak "org.localsend.localsend_app"
 flatpak "org.onlyoffice.desktopeditors"
+flatpak "org.qbittorrent.qBittorrent", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
 flatpak "org.prismlauncher.PrismLauncher"
 flatpak "org.strawberrymusicplayer.strawberry", remote: "fedora", url: "oci+https://registry.fedoraproject.org"
 flatpak "org.vinegarhq.Sober"
