@@ -20,6 +20,7 @@
         r2modman
         lutris-free
         wineWow64Packages.wayland
+        icoutils
         # wine-wayland
         winetricks
         mangohud
