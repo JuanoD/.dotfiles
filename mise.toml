@@ -8,6 +8,7 @@ run = "echo '[bootstrap]\ndotfile_groups = []' > ~/.config/mise/config.local.tom
 
 "~/.config/nixos" = { source = "config/nixos", mode = "symlink" }
 "~/.config/helix" = { source = "config/helix", mode = "symlink" }
+"~/.config/mitos" = { source = "config/mitos", mode = "symlink" }
 "~/.config/k9s" = { source = "config/k9s", mode = "symlink" }
 "~/.config/kanata" = { source = "config/kanata", mode = "symlink" }
 "~/.config/mprocs" = { source = "config/mprocs", mode = "symlink" }

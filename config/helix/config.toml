@@ -35,12 +35,19 @@ esc = ["collapse_selection", "keep_primary_selection"]
 C-r = ":reload-all"
 
 # https://yazi-rs.github.io/docs/tips/#helix-with-zellij
-[keys.normal.C-y]
+[keys.normal.space.t]
 # Open the file(s) in the current window
 y = [
     "normal_mode",
     ":sh zellij run -c -f -x 10% -y 10% --width 80% --height 80% -- ~/.config/helix/yazi-picker.sh open",
 ]
+# y = [
+#   ':sh rm -f /tmp/unique-file',
+#   ':insert-output yazi %{buffer_name} --chooser-file=/tmp/unique-file',
+#   ':insert-output echo "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+#   ':open %sh{cat /tmp/unique-file}',
+#   ':redraw',
+# ]
 # Open the file(s) in a vertical split
 v = [
     "normal_mode",
@@ -52,7 +59,29 @@ h = [
     ":sh zellij run -c -f -x 10% -y 10% --width 80% --height 80% -- ~/.config/helix/yazi-picker.sh hsplit",
 ]
 # Lazygit
+# g = [
+#     "normal_mode",
+#     ":sh zellij run -c -f -x 10% -y 10% --width 80% --height 80% -- ~/.config/helix/lzg.sh",
+# ]
+# https://github.com/helix-editor/helix/discussions/12045#discussioncomment-11499809
+# Zellij won't clear. Use it over ssh
+# g = [
+#     ":new",
+#     ":insert-output lazygit",
+#     ":set mouse false", # First disable mouse to hint helix into activating it
+#     ":set mouse true",
+#     ":buffer-close!",
+#     ":redraw",
+#     ":reload-all"
+# ]
 g = [
-    "normal_mode",
-    ":sh zellij run -c -f -x 10% -y 10% --width 80% --height 80% -- ~/.config/helix/lzg.sh",
+    ":sh echo \"%{file_path_absolute}\" > ~/.cache/helix/file_path_absolute",
+    ":write-all",
+    ":new",
+    ":insert-output lazygit -p \"%sh{git -C ''%sh{dirname %sh{cat ~/.cache/helix/file_path_absolute}}'' rev-parse --show-toplevel}\"",
+    ":buffer-close!",
+    ":set mouse false",
+    ":set mouse true",
+    ":redraw",
+    ":reload-all"
 ]

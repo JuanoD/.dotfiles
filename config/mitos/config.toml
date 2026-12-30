@@ -1,0 +1,39 @@
+theme = "catppuccin_mocha"
+
+[editor]
+line-number = "relative"
+bufferline = "multiple"
+rulers = [80]
+shell = ["zsh", "-c"]
+color-modes = true
+true-color = true
+
+[editor.indent-guides]
+render = true
+
+[editor.soft-wrap]
+enable = true
+
+[editor.whitespace.render]
+space = "all"
+newline = "all"
+tab = "all"
+
+[editor.file-picker]
+hidden = false
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[keys.insert]
+j = { k = "normal_mode", j = "normal_mode" }
+
+[keys.normal]
+esc = ["collapse_selection", "keep_primary_selection"]
+C-r = ":reload-all"
+
+# https://github.com/mitos-editor/mitos/issues/1220
+C-g = [":noop %sh_interactive{lazygit}", ":reload-all"]
+C-y = ':open %sh_interactive{yazi "%{file_path_absolute}" --chooser-file=/dev/stdout}'

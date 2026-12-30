@@ -1,4 +1,4 @@
-{ ... }:
+{ inputs, ... }:
 {
   # Shared defaults for every NixOS configuration, including hosts added
   # later. Individual hosts can still override them.
@@ -16,6 +16,7 @@
         nixd
         nixfmt
         helix
+        inputs.mitos.packages.${pkgs.stdenv.hostPlatform.system}.default
         nix-inspect
         sops
         age

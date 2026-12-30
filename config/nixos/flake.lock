@@ -187,11 +187,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798422992,
-        "narHash": "sha256-jJSvEJuaBxD3w9afxcDbEF8p4dk7JR4SPW4jtu+JtKA=",
+        "lastModified": 1798545584,
+        "narHash": "sha256-rpI3IPbEiEZJ/Nvh0eTRHdLd/D5elJvG0IBnBGyvTiw=",
         "owner": "nix-community",
         "repo": "flake-firefox-nightly",
-        "rev": "4e0c2ba344c9908abc2af0429ebe72b412fda4c2",
+        "rev": "728189a0e08a049f5f87f87e7d725c6b9eb1c3d1",
         "type": "github"
       },
       "original": {
@@ -251,6 +251,29 @@
       "original": {
         "owner": "numtide",
         "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "helix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": [
+          "rust-overlay"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796020228,
+        "narHash": "sha256-jdHB5/uvwrlDis0ER0b6EfqElXqwJUSOj9g1fdxUqGQ=",
+        "owner": "helix-editor",
+        "repo": "helix",
+        "rev": "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "helix-editor",
+        "repo": "helix",
         "type": "github"
       }
     },
@@ -354,6 +377,26 @@
       "original": {
         "owner": "nix-community",
         "repo": "lib-aggregate",
+        "type": "github"
+      }
+    },
+    "mitos": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798501157,
+        "narHash": "sha256-muaesfh+IuueAb6vSQWAvf6uEI5lRCs2fYhKvtoQjEA=",
+        "owner": "mitos-editor",
+        "repo": "mitos",
+        "rev": "8ed8bae265a3e8596ee5d6faa357288d149dc6ad",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mitos-editor",
+        "repo": "mitos",
         "type": "github"
       }
     },
@@ -484,10 +527,12 @@
         "firefox": "firefox",
         "flake-compat": "flake-compat",
         "flake-parts": "flake-parts",
+        "helix": "helix",
         "hex": "hex",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
         "lanzaboote": "lanzaboote",
+        "mitos": "mitos",
         "niri-git": "niri-git",
         "nixdatifier": "nixdatifier",
         "nixpkgs": "nixpkgs",
