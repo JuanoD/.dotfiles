@@ -145,10 +145,16 @@
         ++ [
           kdePackages.filelight
           kdePackages.partitionmanager
-          kdePackages.qt6ct
+          # https://github.com/nixos/nixpkgs/issues/489021
+          (kdePackages.qt6ct.overrideAttrs (oldAttrs: {
+            patches = (oldAttrs.patches or [ ]) ++ [ ./qt6ct-0.11.patch ];
+            name = "qt6ct-kde";
+          }))
+          kdePackages.qtstyleplugin-kvantum
+          libsForQt5.qt5ct
+          libsForQt5.qtstyleplugin-kvantum
           kdePackages.discover
           kdePackages.okular
-          kdePackages.qt6ct
         ];
       programs.kdeconnect.enable = true;
       # gnome
