@@ -8,6 +8,7 @@
       dms = inputs.dms.packages.${system}.default;
       dfiles = inputs.dfiles.packages.${system}.default;
       dux-greeter = inputs.dux-greeter.packages.${system}.default;
+      dux-music = inputs.dux-music.packages.${system}.default;
     in
     {
       imports = [
@@ -24,7 +25,7 @@
       };
 
       # NixOS generations, package diffs and flake updates in the tray
-      programs.nixdatifier.enable =  true;
+      programs.nixdatifier.enable = true;
 
       # greeter and sercrets service
       services.displayManager.dux-greeter = {
@@ -116,6 +117,7 @@
           wl-clipboard
           ghostty
           dux-calendar
+          dux-music
           adw-gtk3
           qpwgraph
           pwvucontrol

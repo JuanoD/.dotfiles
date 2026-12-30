@@ -26,7 +26,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.pre-commit.inputs.nixpkgs.follows = "nixpkgs";
       inputs.pre-commit.inputs.flake-compat.follows = "flake-compat";
-      # inputs.rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
+      inputs.rust-overlay.follows = "rust-overlay";
     };
     niri-git = {
       url = "github:niri-wm/niri/main";
@@ -46,28 +46,35 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-compat.follows = "flake-compat";
       inputs.dux-qt-runtime.follows = "dux-qt-runtime";
-      inputs.dank-qml-common.follows = "dank-qml-common";
+      inputs.dank-qml-common.follows = "dux-qml-common";
     };
     dux-greeter = {
       url = "github:duxlabs-dev/dux-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.dux-qt-runtime.follows = "dux-qt-runtime";
-      inputs.dank-qml-common.follows = "dank-qml-common";
+      inputs.dank-qml-common.follows = "dux-qml-common";
     };
     dfiles = {
       url = "github:duxlabs-dev/dux-files";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.dux-qt-runtime.follows = "dux-qt-runtime";
-      inputs.dank-qml-common.follows = "dank-qml-common";
+      inputs.dank-qml-common.follows = "dux-qml-common";
+    };
+    dux-music = {
+      url = "github:Conava/dux-music";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.dux-qt-runtime.follows = "dux-qt-runtime";
+      inputs.dux-qml-common.follows = "dux-qml-common";
     };
     dux-qt-runtime = {
       url = "github:duxlabs-dev/dux-qt-runtime/v0.4.91";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    dank-qml-common = {
+    dux-qml-common = {
       url = "github:duxlabs-dev/dux-qml-common";
       flake = false;
     };
+    dank-qml-common.follows = "dux-qml-common";
     hex = {
       url = "github:anomalyco/hex";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -83,6 +90,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "nixpkgs";
     };
+    rust-overlay = {
+      url = "github:oxalica/rust-overlay";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
