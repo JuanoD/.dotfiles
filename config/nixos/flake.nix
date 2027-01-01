@@ -41,8 +41,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dms = {
-      # url = "github:duxlabs-dev/dux-shell";
-      url = "github:JuanoD/dux-shell/keys-f13-24";
+      url = "github:duxlabs-dev/dux-shell";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-compat.follows = "flake-compat";
       inputs.dux-qt-runtime.follows = "dux-qt-runtime";
