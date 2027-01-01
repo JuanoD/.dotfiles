@@ -32,7 +32,10 @@
 
       nix.settings = {
         extra-substituters = [ "https://nix-cache.duxlabs.dev" ];
-        extra-trusted-public-keys = [ "dux-1:lrBykuzHKu9F6WsCbK83C9/uOrfqUY1kflRZtrUcMF0=" ];
+        extra-trusted-public-keys = [
+          "dux-1:lrBykuzHKu9F6WsCbK83C9/uOrfqUY1kflRZtrUcMF0="
+          "juanod-nix-cache:fuyM/s36t15xAsGfqYy7OlNIBUYmhNbH2ln4UTpI4Z4="
+        ];
       };
     };
 }
