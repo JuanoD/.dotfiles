@@ -6,6 +6,7 @@
     den.aspects.ssh
     den.aspects.locale
     den.aspects.virt
+    den.aspects.k3s
   ];
   den.aspects.gmk.nixos =
     { pkgs, ... }:
