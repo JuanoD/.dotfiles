@@ -1,6 +1,7 @@
 { den, inputs, ... }:
 {
   den.aspects.orbiter.includes = [
+    den.aspects.kernel
     den.aspects.shell
     den.aspects.secureBoot
     den.aspects.nvidia
@@ -18,15 +19,9 @@
     den.aspects.audio
   ];
   den.aspects.orbiter.nixos =
-    { pkgs, lib, ... }:
+    { pkgs, ... }:
     {
       imports = [ ./_hardware-configuration.nix ];
-
-      boot.kernelPackages = pkgs.linuxPackages_7_3; # go back to latest when the issues are fixed
-      specialisation."latest".configuration = {
-        environment.etc.specialisation.text = "latest";
-        boot.kernelPackages = lib.mkForce pkgs.linuxPackages_latest;
-      };
 
       environment.systemPackages = with pkgs; [
       ];

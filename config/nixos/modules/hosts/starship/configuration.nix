@@ -1,6 +1,7 @@
-{ den, inputs, ... }:
+{ den, ... }:
 {
   den.aspects.starship.includes = [
+    den.aspects.kernel
     den.aspects.shell
     den.aspects.secureBoot
     den.aspects.nvidia
@@ -17,6 +18,7 @@
     den.aspects._8bitdo-rules
     den.aspects.openmouse-rules
     den.aspects.audio
+    den.aspects.nix-signing
   ];
   den.aspects.starship.nixos =
     { pkgs, ... }:
@@ -25,8 +27,6 @@
         # Include the results of the hardware scan.
         ./_hardware-configuration.nix
       ];
-
-      boot.kernelPackages = pkgs.linuxPackages_latest;
 
       boot.kernelModules = [ "ntfs3" ];
 
@@ -40,6 +40,8 @@
         device = "/dev/disk/by-uuid/D016374416372ABC";
         fsType = "ntfs3";
         options = [
+          "uid=1000"
+          "gid=100"
           "nosuid"
           "nodev"
           "nofail"

@@ -1,6 +1,7 @@
 { den, ... }:
 {
   den.aspects.orbiter-ext.includes = [
+    den.aspects.kernel
     den.aspects.shell
     den.aspects.secureBoot
     den.aspects.nvidia
